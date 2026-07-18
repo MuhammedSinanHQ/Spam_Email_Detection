@@ -1,0 +1,36 @@
+body{
+    font-family:Arial;
+    background:#f4f4f4;
+}
+
+.container{
+    width:800px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+textarea{
+    width:100%;
+    padding:15px;
+    font-size:16px;
+}
+
+button{
+    padding:12px 25px;
+    background:#28a745;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:18px;
+}
+
+button:hover{
+    background:#1e7e34;
+}
+
+h1,h2{
+    text-align:center;
+}

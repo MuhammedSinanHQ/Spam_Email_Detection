@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spam Email Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Spam Email Detection</h1>
+
+<form action="/predict" method="POST">
+
+<textarea
+name="message"
+rows="10"
+placeholder="Paste an email or SMS here..."
+required></textarea>
+
+<br><br>
+
+<button type="submit">Detect</button>
+
+</form>
+
+{% if prediction %}
+
+<h2>{{ prediction }}</h2>
+
+{% endif %}
+
+</div>
+
+</body>
+</html>
